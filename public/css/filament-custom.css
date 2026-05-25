@@ -1,0 +1,71 @@
+/* ============================================================
+   GMC MOTORS - SIDEBAR CUSTOM STYLES
+   ============================================================ */
+
+/* 1. Fondo Navy en Sidebar */
+.fi-sidebar, 
+.fi-sidebar > aside, 
+.fi-sidebar-nav { 
+    background-color: #1a2f5a !important; 
+}
+
+/* 2. Texto Blanco en Sidebar (Items y Subitems) - MAS ESPECIFICO */
+.fi-sidebar .fi-sidebar-nav,
+.fi-sidebar .fi-sidebar-nav-list,
+.fi-sidebar .fi-sidebar-item,
+.fi-sidebar .fi-sidebar-item-label {
+    color: #ffffff !important;
+}
+
+/* Iconos del Sidebar */
+.fi-sidebar .fi-icon {
+    color: #ffffff !important;
+}
+
+/* Textos dentro de elementos de navegación */
+.fi-sidebar .fi-sidebar-nav-list .fi-sidebar-item label,
+.fi-sidebar .fi-sidebar-nav-list .fi-sidebar-item span,
+.fi-sidebar .fi-sidebar-nav-list .fi-sidebar-item svg {
+    color: #ffffff !important;
+}
+
+/* Títulos de Grupo */
+.fi-sidebar .fi-sidebar-group-label { 
+    color: rgba(255, 255, 255, 0.6) !important; 
+    font-weight: 700 !important; 
+}
+
+/* 3. Hover, Active & Selection */
+.fi-sidebar .fi-sidebar-item-btn:hover,
+.fi-sidebar .fi-sidebar-item-btn:focus,
+.fi-sidebar .fi-active > .fi-sidebar-item-btn {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    box-shadow: none !important;
+    --tw-ring-color: transparent !important;
+    --tw-ring-offset-width: 0px !important;
+    border-radius: 0.5rem !important;
+}
+
+/* Resaltar texto en activo (Solo ítems principales) */
+.fi-sidebar .fi-sidebar-nav-list > .fi-sidebar-item.fi-active .fi-sidebar-item-label {
+    font-weight: 800 !important;
+}
+
+/* Sub-ítems seleccionados SIN negrita */
+.fi-sidebar-sub-group-items .fi-active .fi-sidebar-item-label {
+    font-weight: normal !important;
+}
+
+/* 4. Footer Sidebar */
+.fi-sidebar-footer { 
+    background-color: rgba(0,0,0,0.2) !important; 
+    border-top: 1px solid rgba(255,255,255,0.1) !important; 
+}
+.fi-sidebar-footer * { 
+    color: white !important; 
+}
+
+/* ============================================================
+   LOGIN PAGE - Estilos movidos a gmc-auth-styles.blade.php
+   No agregar overrides aquí para evitar conflictos CSS
+   ============================================================ */
